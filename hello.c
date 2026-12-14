@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    printf("Namaste, ma coding sikdai chu!\n");
+    printf("Namaste, bbe!\n");
     return 0;
 }
